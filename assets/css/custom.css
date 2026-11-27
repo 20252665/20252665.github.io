@@ -1,0 +1,235 @@
+/* Lab 9 - Custom CSS */
+
+/* Website font */
+body {
+    font-family: Arial, sans-serif;
+    color: #263238;
+}
+
+/* Heading styles */
+h1, h2, h3, h4, h5, h6 {
+    font-family: Georgia, serif;
+    color: #123b5d;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 42px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 26px;
+}
+
+h4 {
+    font-size: 22px;
+}
+
+h5 {
+    font-size: 18px;
+}
+
+h6 {
+    font-size: 16px;
+}
+
+/* Paragraph styles */
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    letter-spacing: 0.3px;
+    margin-bottom: 18px;
+}
+
+/* Button styles */
+button, .btn, a.cv-action {
+    background-color: #176b87;
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+button:hover, .btn:hover, a.cv-action:hover {
+    background-color: #104c63;
+    color: white;
+}
+
+/* Active effect */
+button:active, .btn:active, a.cv-action:active {
+    background-color: #092f40;
+    transform: scale(0.95);
+}
+
+/* Link styles */
+a {
+    color: #176b87;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #104c63;
+    text-decoration: underline;
+}
+/* Section spacing */
+#about, #resume, #portfolio {
+    padding: 70px 20px;
+    margin-bottom: 30px;
+    background-color: #f2f7fa;
+}
+
+/* About section */
+#about .content {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+/* Resume section */
+#resume .resume-item {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+
+/* Portfolio section */
+#portfolio img {
+    max-width: 100%;
+    height: auto;
+    padding: 10px;
+    margin: 15px 0;
+    border: 2px solid #176b87;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+#portfolio h3 {
+    margin-top: 30px;
+}
+/* Navigation menu */
+.navmenu a {
+    background-color: #e0edf5;
+    border: 2px solid #176b87;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    box-shadow: 0 3px 8px #0002;
+}
+
+.navmenu a:hover,
+.navmenu a.active {
+    background-color: #176b87;
+    color: white;
+}
+
+/* Back-to-top button */
+.scroll-top {
+    background-color: #123b5d;
+    border-radius: 10px;
+    width: 45px;
+    height: 45px;
+    box-shadow: 0 4px 12px #0003;
+}
+
+.scroll-top:hover {
+    background-color: #176b87;
+}
+/* Complementary Task - Unordered list */
+#services ul {
+    list-style: none;
+    padding-left: 25px;
+}
+
+#services ul li {
+    margin-bottom: 10px;
+}
+
+#services ul li::before {
+    content: "✓";
+    color: #176b87;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Nested list */
+#services ul ul {
+    background-color: #e0edf5;
+    padding: 15px 25px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+#services ul ul li::before {
+    content: "➜";
+    color: #123b5d;
+}
+
+/* Ordered list */
+#services ol {
+    list-style: none;
+    counter-reset: steps;
+    padding-left: 20px;
+}
+
+#services ol li {
+    counter-increment: steps;
+    margin-bottom: 15px;
+}
+
+#services ol li::before {
+    content: counter(steps) ".";
+    background-color: #176b87;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+/* Complementary Task - Table styling */
+#services table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    box-shadow: 0 4px 12px #0002;
+}
+
+/* Table header */
+#services th {
+    background-color: #176b87;
+    color: white;
+    font-weight: bold;
+}
+
+/* Table cells */
+#services th, #services td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #cbd5e1;
+}
+
+/* Zebra style */
+#services tr:nth-child(even) {
+    background-color: #e0edf5;
+}
+
+/* Row hover effect */
+#services tr:hover td {
+    background-color: #c5e2ed;
+}
+/* Improve homepage text contrast */
+#hero img {
+    filter: brightness(0.45);
+}
+
+#hero::before {
+    background: rgba(0, 0, 0, 0.25);
+}
