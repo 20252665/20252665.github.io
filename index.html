@@ -243,20 +243,21 @@
     <p>Track my AI and programming skills.</p>
 
     <div class="xp-info">
-      <div>Total XP: 100 XP</div>
-      <div>Level: 2</div>
-      <div>Rank: Trainee</div>
+      <div id="totalXP">Total XP: 0 XP</div>
+      <div id="currentLevel">Level: 1</div>
+      <div id="currentRank">Rank: Beginner</div>
     </div>
 
     <h4>Progress to Next Level</h4>
+
     <div class="xp-bar">
-      <div class="xp-fill">50%</div>
+      <div class="xp-fill" id="xpFill">0%</div>
     </div>
 
     <div class="skill-stats">
-      <div>Total Skills: 6</div>
-      <div>Completed Skills: 2</div>
-      <div>Completion Rate: 33%</div>
+      <div id="totalSkills">Total Skills: 0</div>
+      <div id="completedSkills">Completed Skills: 0</div>
+      <div id="completionRate">Completion Rate: 0%</div>
     </div>
 
     <h3>Skill Kanban Board</h3>
@@ -265,38 +266,17 @@
 
       <div class="skill-column planned">
         <h4>Planned</h4>
-        <div class="skill-card">
-          <h5>Machine Learning</h5>
-          <p>Planned | 80 XP</p>
-        </div>
-        <div class="skill-card">
-          <h5>Deep Learning</h5>
-          <p>Planned | 70 XP</p>
-        </div>
+        <div id="plannedSkills"></div>
       </div>
 
       <div class="skill-column in-progress">
         <h4>In Progress</h4>
-        <div class="skill-card">
-          <h5>Python</h5>
-          <p>In Progress | 60 XP</p>
-        </div>
-        <div class="skill-card">
-          <h5>MATLAB</h5>
-          <p>In Progress | 50 XP</p>
-        </div>
+        <div id="progressSkills"></div>
       </div>
 
       <div class="skill-column completed">
         <h4>Completed</h4>
-        <div class="skill-card">
-          <h5>HTML</h5>
-          <p>Completed | 50 XP</p>
-        </div>
-        <div class="skill-card">
-          <h5>CSS</h5>
-          <p>Completed | 50 XP</p>
-        </div>
+        <div id="finishedSkills"></div>
       </div>
 
     </div>
