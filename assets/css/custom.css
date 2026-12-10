@@ -233,3 +233,157 @@ a:hover {
 #hero::before {
     background: rgba(0, 0, 0, 0.25);
 }
+
+/* Lab 10 - Skill Progress Module */
+
+#skill-progress {
+    background: #f5f8fc;
+    padding: 60px 0;
+}
+
+.xp-info,
+.skill-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.xp-info div,
+.skill-stats div {
+    flex: 1;
+    min-width: 150px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+.xp-bar {
+    background: #dce3eb;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.xp-fill {
+    width: 50%;
+    background: #198754;
+    color: white;
+    padding: 8px;
+    text-align: center;
+}
+
+.skill-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.skill-column {
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.skill-column h4 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.planned {
+    background: #e2e8f0;
+}
+
+.in-progress {
+    background: #dbeafe;
+}
+
+.completed {
+    background: #dcfce7;
+}
+
+.skill-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px #00000015;
+    transition: transform 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.skill-card h5 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.skill-card p {
+    margin: 0;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .skill-board {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Lab 10 - Complementary Task */
+
+#services {
+    background: linear-gradient(120deg, #dbeafe, #dcfce7, #e0e7ff);
+    background-size: 300% 300%;
+    animation: gradientMove 6s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+#about {
+    position: relative;
+    overflow: hidden;
+}
+
+#about::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    width: 40px;
+    height: 40px;
+    background: #60a5fa;
+    border-radius: 50%;
+    animation: floating 3s ease-in-out infinite;
+    pointer-events: none;
+}
+
+#about::after {
+    content: "";
+    position: absolute;
+    bottom: 20px;
+    right: 50px;
+    width: 35px;
+    height: 35px;
+    background: #34d399;
+    animation: rotating 5s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes floating {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(15px); }
+}
+
+@keyframes rotating {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
